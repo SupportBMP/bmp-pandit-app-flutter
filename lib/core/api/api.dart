@@ -130,6 +130,10 @@ class Api {
   static Future<dynamic> updateWebBookingAction(Map<String, dynamic> p) => _post('/api/web-booking-management/update-action', p);
   static Future<dynamic> fetchWebBookingById(String id) => _get('/api/web-booking/$id');
 
+  // ── Availability check before the pooja date (BMP-60) ──────────────────
+  static Future<dynamic> getPendingAvailability() => _get('/api/pandit-availability/pending');
+  static Future<dynamic> respondAvailability(Map<String, dynamic> p) => _post('/api/pandit-availability/respond', p);
+
   // ── Kundli ─────────────────────────────────────────────────────────────
   static Future<dynamic> generateKundli(Map<String, dynamic> p) => _post('/api/kundli/generate', p);
   static Future<dynamic> checkKundliCompatibility(Map<String, dynamic> p) => _post('/api/kundli/compatibility', p);

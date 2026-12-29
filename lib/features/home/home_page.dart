@@ -16,6 +16,7 @@ import '../../core/utils/location.dart';
 import '../../core/widgets/brand.dart';
 import '../../core/widgets/ui.dart';
 import '../templates/template_utils.dart';
+import 'availability_card.dart';
 import 'panchang_calendar.dart';
 
 /// Dashboard (HomeTab.js): today's stats, panchang calendar, blessing
@@ -84,6 +85,7 @@ class _HomePageState extends ConsumerState<HomePage> {
               padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
               sliver: SliverList.list(
                 children: [
+                  AvailabilityCard(refreshTick: _refreshTick),
                   PanchangCalendar(
                     latitude: _loc.latitude,
                     longitude: _loc.longitude,

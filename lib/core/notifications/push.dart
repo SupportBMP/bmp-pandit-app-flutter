@@ -7,6 +7,7 @@ import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 
+import '../../features/home/availability_card.dart';
 import '../api/api.dart';
 import '../router/routes.dart';
 import '../storage/prefs.dart';
@@ -93,6 +94,7 @@ class Push {
   }
 
   static Future<void> _showForeground(RemoteMessage m) async {
+    _onData(m.data);
     final n = m.notification;
     if (n == null) return;
     if (Platform.isIOS) return; // iOS presents it via the foreground options above.
@@ -114,7 +116,13 @@ class Push {
     );
   }
 
+  /// Data-driven side effects for any push, shown or tapped.
+  static void _onData(Map<String, dynamic> data) {
+    if (data['type'] == 'availability_check') AvailabilityCheck.refresh.value++;
+  }
+
   static void _route(Map<String, dynamic> data) {
+    _onData(data);
     final route = data['route'];
     if (route is! String || route.isEmpty) return;
     final path = legacyRouteNames[route] ?? (route.startsWith('/') ? route : null);
