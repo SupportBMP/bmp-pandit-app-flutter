@@ -458,5 +458,20 @@
   "trial_active_subscribe_warning": "You currently have an active trial. Subscribing now will end your trial immediately and activate your paid subscription. Do you want to continue?",
   "force_update_title": "Update Required",
   "force_update_message": "This version is no longer supported. Please update the app to continue.",
-  "force_update_button": "Update Now"
+  "force_update_button": "Update Now",
+
+  "availability_title": "Are you coming?",
+  "availability_yes": "Yes, I'm coming",
+  "availability_problem": "I have a problem",
+  "availability_reason_title": "What is the problem?",
+  "availability_reason_unwell": "Unwell",
+  "availability_reason_travel": "Travel",
+  "availability_reason_double_booked": "Double booked",
+  "availability_reason_other": "Other",
+  "availability_note_hint": "Anything else? (optional)",
+  "availability_send": "Send",
+  "availability_thanks": "Thank you! We have noted that you are coming.",
+  "availability_problem_sent": "Thank you for telling us. Our team will call you shortly.",
+  "availability_error": "Could not save your answer. Please try again.",
+  "availability_more": "{{count}} more booking(s) to confirm after this"
 }

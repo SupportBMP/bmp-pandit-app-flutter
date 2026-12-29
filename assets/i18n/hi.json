@@ -446,5 +446,20 @@
   "trial_active_subscribe_warning": "आपका परीक्षण अभी सक्रिय है। अभी सदस्यता लेने से आपका परीक्षण तुरंत समाप्त हो जाएगा और आपकी सशुल्क सदस्यता सक्रिय हो जाएगी। क्या आप जारी रखना चाहते हैं?",
   "force_update_title": "अपडेट आवश्यक है",
   "force_update_message": "यह संस्करण अब समर्थित नहीं है। जारी रखने के लिए कृपया ऐप अपडेट करें।",
-  "force_update_button": "अभी अपडेट करें"
+  "force_update_button": "अभी अपडेट करें",
+
+  "availability_title": "क्या आप आ रहे हैं?",
+  "availability_yes": "हाँ, मैं आ रहा हूँ",
+  "availability_problem": "मुझे समस्या है",
+  "availability_reason_title": "क्या समस्या है?",
+  "availability_reason_unwell": "तबीयत ठीक नहीं",
+  "availability_reason_travel": "यात्रा",
+  "availability_reason_double_booked": "दूसरी बुकिंग है",
+  "availability_reason_other": "अन्य",
+  "availability_note_hint": "कुछ और बताना है? (वैकल्पिक)",
+  "availability_send": "भेजें",
+  "availability_thanks": "धन्यवाद! हमने नोट कर लिया है कि आप आ रहे हैं।",
+  "availability_problem_sent": "बताने के लिए धन्यवाद। हमारी टीम जल्द ही आपको कॉल करेगी।",
+  "availability_error": "आपका जवाब सेव नहीं हो सका। कृपया फिर से कोशिश करें।",
+  "availability_more": "इसके बाद {{count}} और बुकिंग कन्फर्म करनी है"
 }
